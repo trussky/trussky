@@ -1,0 +1,9 @@
+[package]
+name = "trussky-tpm"
+description = "Trusted Platform Module (TPM) app for Trussky devices."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true

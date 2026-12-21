@@ -1,0 +1,13 @@
+[package]
+name = "trussky-cli"
+description = "Command-line interface for Trussky devices."
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "trussky"
+path = "src/main.rs"
